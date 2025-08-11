@@ -1,0 +1,18 @@
+
+body{
+    background: linear-gradient(rgba(152, 198, 212, 0.959), rgb(47, 201, 98) ,rgb(163, 90, 141));
+}
+p{
+background: linear-gradient(rgb(127, 201, 219), rgb(117, 192, 20), rgb(202, 42, 154));
+}
+img{
+    background:antiquewhite
+    
+    box-shadow: aqua;
+
+    img border: 2px solid pink;
+
+}
+body dog{
+    background: linear-gradient(rgb(69, 163, 192),rgb(188, 72, 223))
+}
